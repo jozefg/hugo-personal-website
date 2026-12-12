@@ -5,11 +5,12 @@ title: Lectures on Principles of Dependent Type Theory
 ## Basic Information
 
 This is a joint series of lectures with Carlo Angiuli aimed at graduate
-students on the modern design of full-spectrum dependent type theories, such as
-the core calculi of proof assistants like Agda, Coq, and Lean. The goal is to
-prepare researchers with some exposure to proof assistants to engage with
-current research on dependent type theory. The course is based on the textbook
-draft [Principles of Dependent Type theory](/papers/type-theory-book.pdf).
+students and researchers on the modern design of full-spectrum dependent type
+theories, such as the core calculi of proof assistants like Agda, Coq, and
+Lean. The goal is to prepare researchers with some exposure to proof assistants
+to engage with current research on dependent type theory. The course is based
+on the textbook draft
+[Principles of Dependent Type theory](/papers/type-theory-book.pdf).
 
 ## Schedule
 
@@ -27,7 +28,7 @@ draft [Principles of Dependent Type theory](/papers/type-theory-book.pdf).
         <td>01</td>
         <td>Core Martin-Löf type theory</td>
         <td>Chapter 1; &sect;2.3, &sect;2.4</td>
-        <td><span class="warning", style="color:red;">Forthcoming!</span></td>
+        <td><a href="exercise1.pdf">PDF</a></td>
       </tr>
       <tr>
         <td>02</td>

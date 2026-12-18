@@ -10,7 +10,7 @@ theories, such as the core calculi of proof assistants like Agda, Coq, and
 Lean. The goal is to prepare researchers with some exposure to proof assistants
 to engage with current research on dependent type theory. The course is based
 on the textbook draft
-[Principles of Dependent Type theory](/papers/type-theory-book.pdf).
+[Principles of Dependent Type Theory](/papers/type-theory-book.pdf).
 
 ## Schedule
 
